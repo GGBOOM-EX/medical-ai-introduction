@@ -51,9 +51,12 @@ CODON 提出以「**统一数据模型 + 可复现执行 + 开放接口**」重�
 
 部署于 GitHub Pages：
 
-**https://ggboom-ex.github.io/医学人工智能导论/**
+**https://ggboom-ex.github.io/medical-ai-introduction/**
 
-若链接暂未生效，Pages 首次构建通常需要 1–2 分钟。也可按下方「快速开始」在本地运行。
+仓库地址：**https://github.com/GGBOOM-EX/medical-ai-introduction**
+
+> 仓库名使用英文 slug（GitHub 不支持中文仓库名），项目中文名见标题与仓库描述。
+> 若链接暂未生效，Pages 首次构建通常需要 1–2 分钟。也可按下方「快速开始」在本地运行。
 
 ---
 
@@ -115,8 +118,8 @@ DNA / PROTEIN / MOLECULE 三类输入通过 `radiogroup` + 滑动指示块实现
 ### 方式一：直接打开
 
 ```bash
-git clone https://github.com/GGBOOM-EX/医学人工智能导论.git
-cd 医学人工智能导论
+git clone https://github.com/GGBOOM-EX/medical-ai-introduction.git
+cd medical-ai-introduction
 ```
 
 双击 `index.html` 即可。本地字体通过 `@font-face` 加载，`file://` 协议下同样有效。

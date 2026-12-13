@@ -285,6 +285,8 @@ textarea.invalid{border-color:#e59b83;outline-color:#e59b83;background:#1f1714}
 .community h2{font-size:clamp(54px,8.5vw,124px);line-height:.86;margin:70px 0 48px}
 .community-bottom{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:70px}
 .community-bottom p{font-size:13px;line-height:1.8}
+.release-trigger{display:block;margin-top:10px;padding:0;background:none;border:0;font:inherit;font-size:12px;color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;cursor:pointer;transition:color .2s var(--ease)}
+.release-trigger:hover{color:var(--accent-ink,var(--ink));text-decoration-color:var(--acid-deep)}
 .signup-form{display:flex;align-items:center;gap:10px;border:1px solid var(--ink);border-radius:var(--pill);width:min(100%,560px);padding:6px 6px 6px 24px;background:color-mix(in srgb,var(--paper) 45%,transparent)}
 .signup-form input{background:transparent;border:0;padding:12px 0;flex:1;min-width:0;color:var(--ink);font-size:13px;border-radius:0}
 .signup-form input::placeholder{color:#576440}

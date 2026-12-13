@@ -45,7 +45,9 @@
   });
 
   // Keep navigation in sync with the section currently being read.
-  const navLinks = $$(".desktop-nav a, .mobile-nav a");
+  const navLinks = $$(".desktop-nav a, .mobile-nav a").filter((link) =>
+    (link.getAttribute("href") || "").startsWith("#")
+  );
   const navSections = navLinks.map((link) => $(link.getAttribute("href"))).filter(Boolean);
   const setActiveNav = (id) => {
     navLinks.forEach((link) => {
