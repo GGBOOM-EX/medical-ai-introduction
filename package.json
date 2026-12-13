@@ -1,0 +1,16 @@
+{
+  "name": "codon-landing",
+  "version": "0.4.0",
+  "private": true,
+  "description": "CODON open-source biocomputing infrastructure landing page",
+  "scripts": {
+    "start": "python -m http.server 4173 --bind 127.0.0.1",
+    "verify": "node verify.cjs"
+  },
+  "keywords": ["biocomputing", "open-source", "bioinformatics"],
+  "license": "MIT",
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.2"
+  }
+}
